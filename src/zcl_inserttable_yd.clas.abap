@@ -48,7 +48,7 @@ delete from ztableyd.
 
       out->write( |Insertado!| ).
     ELSE.
-      out->write( |Error al insertar!| ).
+      out->write( |Error al insertar los datos!| ).
     ENDIF.
   ENDMETHOD.
 
